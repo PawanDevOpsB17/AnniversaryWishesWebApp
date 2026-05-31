@@ -1,4 +1,10 @@
-body{margin:0;font-family:Poppins,sans-serif;background:#111;color:#fff} 
+body{
+  margin:0;
+  font-family:Poppins,sans-serif;
+  background:#111;
+  color:#fff;
+}
+
 .hero{
   min-height:100vh;
   display:flex;
@@ -19,14 +25,29 @@ body{margin:0;font-family:Poppins,sans-serif;background:#111;color:#fff}
   background-repeat:no-repeat;
 
   color:white;
-} 
-.btn{background:#111;
-color:#fff;
-padding:12px 18px;
-text-decoration:none;
-border-radius:8px} .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:12px} img{max-width:100%} #wishWall 
+}
 
-.card{border:1px solid #333;
-padding:10px;margin:10px 0;
-border-radius:10px}
+.btn{
+  background:#111;
+  color:#fff;
+  padding:12px 18px;
+  text-decoration:none;
+  border-radius:8px;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:12px;
+}
+
+img{
+  max-width:100%;
+}
+
+#wishWall .card{
+  border:1px solid #333;
+  padding:10px;
+  margin:10px 0;
+  border-radius:10px;
+}
